@@ -14,5 +14,13 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Enter text here" />
+    <AutoCompleteTextView
+        android:layout_margin="20dp"
+        android:layout_below="@id/editText"
+        android:id="@+id/editText1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter text here" />
+
 
 </RelativeLayout>

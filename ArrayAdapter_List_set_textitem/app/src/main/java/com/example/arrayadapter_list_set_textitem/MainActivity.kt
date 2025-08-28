@@ -17,7 +17,7 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
 
-
+        val editText1 = findViewById<AutoCompleteTextView>(R.id.editText1)
         val editText = findViewById<AutoCompleteTextView>(R.id.editText)
         val adapter = ArrayAdapter(this, android.R.layout.simple_dropdown_item_1line, enteredTextList)
         editText.setAdapter(adapter)
