@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">DaburSSMApplication</string>
+    <string name="save_to_drive">Save to Drive</string>
+    <string name="selected_item">Selected item:</string>
+
+
+    <string-array name="brand_name">
+        <item>Activ 1 Ltr</item>
+        <item>Activ 200ml</item>
+        <item>Real Activ Coconut Water Pet</item>
+        <item>Real Activ Coconut Water Aloe Lemon</item>
+        <item>Real Activ Coconut Water Tetra</item>
+        <item>Activ Fiber 1Ltr</item>
+        <item>Activ Fiber 200ml</item>
+        <item>Activ Gift Pack</item>
+        <item>Capsico</item>
+        <item>Hommade Coconut Milk</item>
+        <item>Hommade Lemoneez</item>
+        <item>Hommade Pastes</item>
+        <item>Hommade Tomato Puree</item>
+        <item>Real 1 Ltr</item>
+        <item>Real 1 Ltr Masala</item>
+        <item>Real 200ml</item>
+        <item>Real 200ml Masala</item>
+        <item>Real Drinks Koolerz</item>
+        <item>Real FrutORS</item>
+        <item>Dabur Vedic Immunity Tea</item>
+        <item>Real Soya Milk</item>
+        <item>Dabur Ghee</item>
+        <item>Gulab Jamun</item>
+        <item>Real Activ Coconut Water Tetra 1LTR</item>
+        <item>Real Activ Coconut Water Tetra 200ML</item>
+        <item>Real Aloe Pet -1Ltr</item>
+        <item>Dabur Immunity Kit</item>
+        <item>Real 125ml</item>
+        <item>Immunity Juices</item>
+        <item>Real Honey</item>
+        <item>MilkShake</item>
+        <item>Imli Sauce</item>
+        <item>Real Milk</item>
+        <item>Hommade Chutneys</item>
+        <item>Hommade Pickles</item>
+        <item>Real JuC Gift Pack</item>
+        <item>Magic Masala</item>
+        <item>Real Fizz</item>
+        <item>Real Pet</item>
+    </string-array>
+</resources>

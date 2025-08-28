@@ -1,0 +1,1303 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".Stockiest_Closingstock_Create">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+
+        <LinearLayout
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <ImageView
+                android:layout_marginTop="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:src="@drawable/daburlog"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:layout_marginTop="20dp"
+                android:background="@color/black"
+                android:textColor="@color/white"
+                android:text="Stockiest closing stock:- Enter only PCS Here"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Stockiest Name"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editStockiestName"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Town Name"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editTownName"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Activity Name"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editActivityName"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Orange Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editOrangeLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Mango Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editMangoLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Mix Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editMixLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Pinapple Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editPinappleLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Guava Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editGuavaLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Litchi Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editLitchiLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Apple Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editAppleLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Pomegranate Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editPomeLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Grape Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editGrapeLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Cranberry Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editCranberryLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Mosambi Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editMosambiLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textSize="20dp"
+                android:text="Real 180ml "
+                android:background="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Orange 180ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editOrange180mlCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Mango 180ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editMango180mlCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Mix 180ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editMix180mlCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Pinapple 180ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editPinapple180mlCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Guava 180ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editGuava180mlCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Litchi 180ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editLitchi180mlCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Apple 180ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editApple180mlCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Pomegranate 180ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editPome180mlCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Grape 180ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editGrape180mlCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Cranberry 180ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editCranberry180mlCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Total Mosambi 180ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editMosambi180mlCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textSize="20dp"
+                android:text="Real Active Ltr "
+                android:background="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Active Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/activeLtrCases"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Coconut Water Pet Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/coconutwaterPet"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Coconut Water Tetra Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/coconutwaterTetra"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Real 125ml Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/real125ml"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Koolerz 250ml Pet Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/koolerz250mlPet"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Koolerz 600ml Pet Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/koolerz600mlPet"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Koolerz 1200ml Pet Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/koolerz1200mlPet"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Koolerz 2 Ltr Pet Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/koolerz2LtrPet"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Koolerz 150ml Rs 10 Tetra Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/koolerz150mlPet"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Real Pet 200ml Pet Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/realPet200ml"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Real Pet 500ml Pet Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/realPet500ml"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Real Aloe Pet Ltr Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/aloePetLtr"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Milkshake Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/milkshake"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Ginger Garlic Rs 5"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/ggrs5"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Ginger Garlic 100gm Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/gingergarlic100gm"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Ginger Garlic 200gm Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/gingergarlic200gm"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Tomoto Puree"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/tomotopuree"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Lemoneez Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/lemoneez"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Coconut Milk"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/coconutmilk"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Dabur Imli Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/imliSauce"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Dabur Chutney"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/chutney"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Dabur Hajmola Jeera"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/hajmolajeera"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Real Fizz"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/fizz"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Dabur Ghee Pcs"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/cowGhee"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+
+            <TextView
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="40dp"
+                android:gravity="center"
+                android:id="@+id/totalsaleamount"
+                android:layout_width="195dp"
+                android:layout_height="30dp"
+                android:background="#120101"
+                android:textColorHint="@color/white"
+                android:hint="Total Closing Stock " />
+
+            <TextView
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="40dp"
+                android:gravity="center"
+                android:id="@+id/totalltrvalue"
+                android:layout_width="195dp"
+                android:layout_height="30dp"
+                android:background="#120101"
+                android:textColorHint="@color/white"
+                android:hint="Total Ltr Stock " />
+
+            <TextView
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="40dp"
+                android:gravity="center"
+                android:id="@+id/totalreal180ml"
+                android:layout_width="195dp"
+                android:layout_height="30dp"
+                android:background="#120101"
+                android:textColorHint="@color/white"
+                android:hint="Total Real 180ml" />
+
+            <TextView
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="40dp"
+                android:gravity="center"
+                android:id="@+id/totalrestofbrand"
+                android:layout_width="195dp"
+                android:layout_height="30dp"
+                android:background="#120101"
+                android:textColorHint="@color/white"
+                android:hint="Total Rest of Brand" />
+
+
+            <Button
+                android:id="@+id/btnSavetoDrive"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/save_to_drive"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+</LinearLayout>
+
+

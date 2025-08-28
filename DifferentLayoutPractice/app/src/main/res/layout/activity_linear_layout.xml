@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".MainActivity">
+
+
+        <LinearLayout
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_marginTop="30dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+            <Button
+                android:text="MFG"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter MFG"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:inputType="date"
+                    android:id="@+id/editMfg"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:text="MFG"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:hint="Enter Exp"
+                    app:boxStrokeColor="@color/black"
+                    app:hintTextColor="#051BAC"
+                    android:textColorHint="#051BAC"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginEnd="30dp"
+                    app:endIconMode="clear_text"
+                    app:counterEnabled="true"
+                    android:maxLength="20"
+                    app:helperText="Required"
+                    app:helperTextTextColor="#F44336"
+                    >
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:inputType="date"
+                        android:id="@+id/editExp"
+                        android:textColor="@color/black"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLength="20"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Stockiest Name"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editStockiestName"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter SSM Name"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:inputType="textCapSentences"
+                    android:id="@+id/editSsmName"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Town Name"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:inputType="textCapSentences"
+                    android:id="@+id/editTownName"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Beat Name"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:inputType="textCapSentences"
+                    android:id="@+id/editBeatName"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Retailer Name"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:inputType="textCapSentences"
+                    android:id="@+id/editRetailerName"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Item Name"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:inputType="textCapSentences"
+                    android:id="@+id/editItemName"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Enter Item Batch No"
+                app:boxStrokeColor="@color/black"
+                app:hintTextColor="#051BAC"
+                android:textColorHint="#051BAC"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                app:endIconMode="clear_text"
+                app:counterEnabled="true"
+                android:maxLength="20"
+                app:helperText="Required"
+                app:helperTextTextColor="#F44336"
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:inputType="textCapWords"
+                    android:id="@+id/editBatc"
+                    android:textColor="@color/black"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLength="20"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:hint="Enter Item Ba No"
+            app:boxStrokeColor="@color/black"
+            app:hintTextColor="#051BAC"
+            android:textColorHint="#051BAC"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp"
+            app:endIconMode="clear_text"
+            app:counterEnabled="true"
+            android:maxLength="20"
+            app:helperText="Required"
+            app:helperTextTextColor="#F44336"
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:inputType="textCapWords"
+                android:id="@+id/editBat"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLength="20"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:hint="Enter Item Batch No"
+            app:boxStrokeColor="@color/black"
+            app:hintTextColor="#051BAC"
+            android:textColorHint="#051BAC"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp"
+            app:endIconMode="clear_text"
+            app:counterEnabled="true"
+            android:maxLength="20"
+            app:helperText="Required"
+            app:helperTextTextColor="#F44336"
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:inputType="textCapWords"
+                android:id="@+id/editBatchNo"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLength="20"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+    </LinearLayout>
+
+            <Button
+                android:id="@+id/btnSavetoDrive"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="save_to_drive"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+</ScrollView>
+
+
+

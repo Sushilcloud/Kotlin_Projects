@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Everyentry_on_edittext_saved_as_Dropdown" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Everyentry_on_edittext_saved_as_Dropdown" parent="Base.Theme.Everyentry_on_edittext_saved_as_Dropdown" />
+</resources>
